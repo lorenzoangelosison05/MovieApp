@@ -1,0 +1,17 @@
+body{margin:0;font-family:Arial;background:#121212;color:#fff}
+header{background:#1f1f1f;padding:15px 30px;display:flex;justify-content:space-between}
+header h2{color:#f5c518;cursor:pointer;margin:0}
+nav a{color:white;margin-left:15px;text-decoration:none}
+nav button{margin-left:15px;margin-top:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px;padding:30px}
+.card{background:#1f1f1f;padding:15px;border-radius:6px}
+button{margin-top:10px;padding:6px 10px;border:none;background:#f5c518;border-radius:4px;cursor:pointer}
+.adminBadge {
+  background: #f5b400;
+  color: #111;
+  font-weight: 800;
+  padding: 6px 10px;
+  border-radius: 10px;
+  font-size: 12px;
+  margin-left: 15px;
+}
